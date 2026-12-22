@@ -74,3 +74,9 @@ it with av.
   PATCHES.md, the licences).
 - `asciiverse/record-preview.sh`: the 100x30 catalog preview, with hub's
   castrec.py.
+- Windows ARM64 (aarch64-pc-windows-gnu) since v20210407-av.4: cross-built on Linux
+  with llvm-mingw 20261202 (pinned), beside the x64 MinGW-w64 build; no
+  code change.
+- macOS archives in v20210407-av.4 are carried over unchanged from v20210407-av.3 (Mac
+  runners oversubscribed; no Mac-side change). The workflow's macos-carry
+  job downloads them; the real macos job is kept, switched off.
